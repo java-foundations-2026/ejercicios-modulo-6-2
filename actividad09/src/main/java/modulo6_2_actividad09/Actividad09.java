@@ -6,5 +6,16 @@ public class Actividad09 {
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
     // TODO: valida el número.
+    
+    double numero = input.nextDouble();
+
+    while (numero < 0) {
+        System.out.println("Número no válido");
+        numero = input.nextDouble();
+    }
+
+    System.out.println("Raíz: " + Math.sqrt(numero));
+
+    
   }
 }
